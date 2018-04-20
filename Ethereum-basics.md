@@ -96,7 +96,7 @@
 ## Ethereum Virtual Machine (EVM)
 * wiki [Ethereum Virtual Machine (EVM)](https://github.com/ethereum/wiki/wiki/Ethereum-Virtual-Machine-(EVM)-Awesome-List)
 
-## EVM-c / eWASM / KWASM
+## EVM-C / eWASM / KWASM
 * `17 mins` - 2017.11.26 - [DevCon3: EVM-C: Portable API for Ethereum Virtual Machines](https://www.youtube.com/watch?v=fps6cSoJxpQ&list=PLaM7G4Llrb7zNTxQXqHTBRsJRQmD0eN7Z)
 * `64 mins` - 2018.03.08 - [EthCC: EVM-C / eWASM / KWASM](https://www.youtube.com/watch?v=1cmJmJ92T0Y&t=)
 * wiki [Ethereum flavored WebAssembly (eWASM) Design](https://github.com/ewasm/design/blob/master/README.md)
