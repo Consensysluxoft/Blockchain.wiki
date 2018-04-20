@@ -1,4 +1,4 @@
-**Basics**  Consensysluxoft/Blockchain
+**Basics**
 - [Blockchain/Ethereum](https://github.com/Consensysluxoft/Blockchain/wiki/Ethereum-basics#blockchainethereum)
 - [Building Blockchain in Javascript](https://github.com/Consensysluxoft/Blockchain/wiki/Ethereum-basics#building-blockchain-in-javascript)
 - [Forks](https://github.com/Consensysluxoft/Blockchain/wiki/Ethereum-basics#forks)
